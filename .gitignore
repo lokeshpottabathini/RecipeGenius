@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+recipevenv/
+.venv/
+
+# Model & Dataset (too big for GitHub)
+recipenlg.csv
+recipe_model_tiny/
+
+# Streamlit
+.streamlit/
+*.log
+
+# VS Code
+.vscode/
